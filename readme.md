@@ -28,7 +28,7 @@ venv\Scripts\activate
 
 - Run the following command to install the dependencies contained in the requirements.txt file:
 
-python install -r requirements.txt
+pip install -r requirements.txt
 
 ### Step 4: Configure the environment variables
 
